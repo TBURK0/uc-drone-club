@@ -172,7 +172,7 @@ button,input,select,textarea{font:inherit}
 .photo-fake p{position:relative;z-index:1;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--cream)}
 .prize-fake{background:rgba(0,0,0,.18);flex-direction:column;justify-content:flex-end;align-items:flex-start}
 .prize-fake span{font-family:var(--mono);letter-spacing:.16em}
-.prize-fake b{font-family:var(--head);font-size:64px;line-height:.9}
+.prize-fake b{font-family:var(--head);font-size:clamp(28px,5vw,44px);line-height:1.05;max-width:12ch}
 
 .tracks{grid-template-columns:repeat(3,1fr)}
 .track{border:1px dashed rgba(255,42,31,.55);padding:22px;background:rgba(225,6,0,.06)}

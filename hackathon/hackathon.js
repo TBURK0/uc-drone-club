@@ -90,7 +90,7 @@
     "teams: 1-4",
     "ai_tools: allowed",
     "license: MIT required",
-    "prize_pool: TBA",
+    "prize_pool: Announcing soon",
     "$ ./run_track --id A",
     "track A: software sim-to-real",
     "$ _"
