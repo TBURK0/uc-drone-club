@@ -10,12 +10,14 @@ Live site: [https://tburk0.github.io/uc-drone-club/](https://tburk0.github.io/uc
 - `/timeline` — Project timeline
 - `/events` — Spring 2027 events
 - `/sponsors` — Sponsorship tiers and PDF
+- `/hackathon` — Drone Sim Hackathon attendance signup
 
 ## Edit the site
 
 The published files live at the repository root:
 
-- Page HTML: `index.html`, `timeline/index.html`, `events/index.html`, `sponsors/index.html`, `404.html`
+- Page HTML: `index.html`, `timeline/index.html`, `events/index.html`, `sponsors/index.html`, `hackathon/index.html`, `404.html`
+- Hackathon page assets: `hackathon/hackathon.css`, `hackathon/hackathon.js`
 - Styles: `assets/styles-B5rjKe_m.css`
 - App scripts: `assets/*.js`
 - Media: `__l5e/assets-v1/` (logo, drone photos, bench-test video and poster, sponsor sheet PDF)
@@ -38,3 +40,5 @@ On the original Lovable site, the Join and Sponsor/partner modal forms posted to
 - Partner/sponsor form handler: `88a824207449123fe0fd7c7236a015491c8b3a5983751d931a4090870d91b93f`
 
 GitHub Pages is static hosting, so those `/_serverFn/...` endpoints are not available here. The forms still open and validate in the browser, but submitting them cannot save to the old Lovable backend until a new form endpoint is added.
+
+The hackathon attendance form on `/hackathon/` posts with FormSubmit AJAX to `https://formsubmit.co/ajax/ucdroneclub@gmail.com`. The first submission to a new FormSubmit address sends an activation email to that inbox. Confirm it before relying on later signups.
