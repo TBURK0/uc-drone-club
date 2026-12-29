@@ -1,43 +1,44 @@
 # UC Drone Club
 
-Static copy of the University of Cincinnati Drone Club website for GitHub Pages.
+Static University of Cincinnati Drone Club website for GitHub Pages.
 
 Live site: [https://tburk0.github.io/uc-drone-club/](https://tburk0.github.io/uc-drone-club/)
 
 ## Pages
 
-- `/` — Research drone home
-- `/timeline` — Project timeline
+- `/` — Home (Bodoni / Archivo design, Oxblood `#7A0C14`)
 - `/events` — Spring 2027 events
-- `/sponsors` — Sponsorship tiers and PDF
-- `/hackathon` — Drone Sim Hackathon attendance signup
+- `/hackathon` — Drone Sim Hackathon attendance signup (Feb 26–28, 2027)
+- `/sponsors` — Sponsorship tiers
+- `/timeline` — Project timeline
+- `404.html` — Not found
 
-## Edit the site
+## Design system
 
-The published files live at the repository root:
+- Fonts: Bodoni Moda (display), Archivo (body)
+- Accent: Oxblood `#7A0C14`, soft `#ecd3d5`, tag `#bd9296`
+- Shared chrome: `assets/site.css`, `assets/site.js`
+- Home motion: `assets/home.js`
+- Dither poster art: `assets/dither/*.webp`
 
-- Page HTML: `index.html`, `timeline/index.html`, `events/index.html`, `sponsors/index.html`, `hackathon/index.html`, `404.html`
-- Hackathon page assets: `hackathon/hackathon.css`, `hackathon/hackathon.js`
-- Styles: `assets/styles-B5rjKe_m.css`
-- App scripts: `assets/*.js`
-- Media: `__l5e/assets-v1/` (logo, drone photos, bench-test video and poster, sponsor sheet PDF)
-- Favicon: `favicon.png`
-- Social preview: `og-image.png`
+Keep the inline base-path script at the top of each HTML `<head>` so the same files work under `/uc-drone-club/` and at a domain root. `.nojekyll` is required so GitHub Pages serves the `__l5e` folder.
 
-Keep the inline base-path script at the top of each HTML `<head>`. It lets the same files work under `/uc-drone-club/` and at a domain root if a custom domain is added later. `.nojekyll` is required so GitHub Pages serves the `__l5e` folder.
+## Forms
 
-## Redeploy
-
-Push to `main`. The workflow in `.github/workflows/pages.yml` publishes the repository to GitHub Pages.
-
-GitHub Pages for this repository is already set to use GitHub Actions as the source.
-
-## Join and sponsor CTAs
-
-GitHub Pages is static, so the old Lovable Join and Sponsor modal forms (which posted to `/_serverFn/...`) are not used. Member CTAs point to Discord (`https://discord.gg/J2ZNQ5EWn`) and the hackathon signup at `/hackathon/`. Sponsor CTAs use `mailto:ucdroneclub@gmail.com`.
-
-The hackathon attendance form on `/hackathon/` posts with FormSubmit AJAX to `https://formsubmit.co/ajax/ucdroneclub@gmail.com`. The first submission to a new FormSubmit address sends an activation email to that inbox. Confirm it before relying on later signups.
+- Hackathon attendance and email subscribe use FormSubmit AJAX: `https://formsubmit.co/ajax/ucdroneclub@gmail.com`
+- Hackathon `_subject`: `New hackathon signup`
+- Subscribe `_subject`: `New email subscriber`
+- First submission to a new FormSubmit address requires inbox activation
 
 ## Socials
 
-Footer and hackathon page link to Instagram, X, YouTube, Discord, Campus Link (`https://getinvolved.uc.edu/organization/ucdc`), and `mailto:ucdroneclub@gmail.com`.
+- Discord: https://discord.gg/J2ZNQ5EWn
+- Instagram: https://www.instagram.com/ucdroneclub
+- X: https://x.com/UCDroneClub
+- YouTube: https://www.youtube.com/@UCDroneClub
+- Campus Link: https://getinvolved.uc.edu/organization/ucdc
+- Email: ucdroneclub@gmail.com
+
+## Redeploy
+
+Push to `main`. `.github/workflows/pages.yml` publishes the repository to GitHub Pages.

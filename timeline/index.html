@@ -1,13 +1,122 @@
-<!DOCTYPE html><html lang="en"><head><script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<script>
 (function () {
   var path = location.pathname || "/";
   var underProject = path === "/uc-drone-club" || path.indexOf("/uc-drone-club/") === 0;
-  var base = underProject ? "/uc-drone-club/" : "/";
-  window.__UC_SITE_BASE__ = base;
-
+  window.__UC_SITE_BASE__ = underProject ? "/uc-drone-club/" : "/";
 })();
-</script><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="../__l5e/assets-v1/79eb5afe-d61a-441d-b338-a5c10080439a/ucdc_logo.jpg"/><link rel="preload" as="image" href="../__l5e/assets-v1/af5030a3-7906-42a8-a3bc-ef489e5f651e/throttle-test-poster.jpg"/><link rel="stylesheet" href="../assets/styles-B5rjKe_m.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" data-precedence="default"/><title>Project Timeline — UC Drone Club</title><meta name="description" content="Follow UC Drone Club projects from early hardware tests to current research. Explore the autonomous interception drone project and original bench-test footage."/><meta property="og:title" content="Project Timeline — UC Drone Club"/><meta property="og:description" content="An interactive record of UC Drone Club research, milestones and test footage."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><link rel="modulepreload" href="../assets/index-D9X9pbw_.js"/><link rel="modulepreload" href="../assets/timeline-BbP3diqN.js"/><link rel="modulepreload" href="../assets/button-CNrjv0LY.js"/><link rel="modulepreload" href="../assets/arrow-left-DBjIBgfE.js"/><link rel="modulepreload" href="../assets/check-BHElQ-nj.js"/><link rel="modulepreload" href="../assets/project-timeline-VWyefExM.js"/><link rel="icon" type="image/png" href="../favicon.png"/>
+</script>
+<title>Project Timeline — UC Drone Club</title>
+<meta name="description" content="UC Drone Club research timeline: autonomous interception and RL model training." />
+<meta property="og:title" content="Project Timeline — UC Drone Club" />
+<meta property="og:description" content="UC Drone Club research timeline: autonomous interception and RL model training." />
+<link rel="icon" href="../favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/site.css" />
 
-<meta name="twitter:title" content="Project Timeline — UC Drone Club"><meta name="twitter:description" content="An interactive record of UC Drone Club research, milestones and test footage."><meta property="og:image" content="https://tburk0.github.io/uc-drone-club/og-image.png"><meta name="twitter:image" content="https://tburk0.github.io/uc-drone-club/og-image.png"></head><body><!--$--><div class="lt-shell tm-page"><header class="lt-header tm-header"><a class="lt-brand" href="../"><img src="../__l5e/assets-v1/79eb5afe-d61a-441d-b338-a5c10080439a/ucdc_logo.jpg" alt="UC Drone Club logo"/><span><b>UC DRONE CLUB</b><small>DESIGN · BUILD · FLY</small></span></a><div class="tm-header-links"><a class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2" href="../"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg> Club home</a><span class="tm-header-active">Timeline</span></div></header><main><section class="tm-heading"><div><p class="tm-kicker">UCDC / Project log</p><h1>Project timeline</h1></div><div class="tm-heading-meta"><span>01 project</span><span class="tm-live"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-radio" aria-hidden="true"><path d="M16.247 7.761a6 6 0 0 1 0 8.478"></path><path d="M19.075 4.933a10 10 0 0 1 0 14.134"></path><path d="M4.925 19.067a10 10 0 0 1 0-14.134"></path><path d="M7.753 16.239a6 6 0 0 1 0-8.478"></path><circle cx="12" cy="12" r="2"></circle></svg> Research in progress</span></div></section><div class="tm-workspace"><section class="tm-map" aria-label="Interactive project timeline"><div class="tm-map-caption"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-branch" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3"></path><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle></svg><span>01 / Autonomous interception</span></div><div data-testid="rf__wrapper" style="width:100%;height:100%;overflow:hidden;position:relative;z-index:0" class="react-flow dark" role="application"><div class="react-flow__renderer" style="position:absolute;width:100%;height:100%;top:0;left:0"><div class="react-flow__pane draggable" style="position:absolute;width:100%;height:100%;top:0;left:0"><div class="react-flow__viewport xyflow__viewport react-flow__container" style="transform:translate(0px,0px) scale(1)"><div class="react-flow__edges"></div><div class="react-flow__edgelabel-renderer"></div><div class="react-flow__nodes" style="position:absolute;width:100%;height:100%;top:0;left:0"><div class="react-flow__node react-flow__node-milestone selectable" style="z-index:0;transform:translate(0px,180px);pointer-events:all;visibility:hidden" data-id="project" data-testid="rf__node-project" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1"><div class="tm-node "><div data-nodeid="project" data-handlepos="left" data-id="1-project-null-target" class="react-flow__handle react-flow__handle-left nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2 tm-node-button nodrag" aria-label="View Autonomous interception drone" aria-pressed="false"><span class="tm-kicker">Project 01</span><strong>Autonomous interception drone</strong><span class="tm-status "><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-branch" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3"></path><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle></svg>Project</span></button><div data-nodeid="project" data-handlepos="right" data-id="1-project-null-source" class="react-flow__handle react-flow__handle-right nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div></div><div class="react-flow__node react-flow__node-milestone selectable" style="z-index:0;transform:translate(370px,180px);pointer-events:all;visibility:hidden" data-id="throttle" data-testid="rf__node-throttle" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1"><div class="tm-node "><div data-nodeid="throttle" data-handlepos="left" data-id="1-throttle-null-target" class="react-flow__handle react-flow__handle-left nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2 tm-node-button nodrag" aria-label="View Two-prop motor throttle test" aria-pressed="false"><span class="tm-kicker">01 / Early testing</span><div class="tm-node-photo"><img src="../__l5e/assets-v1/af5030a3-7906-42a8-a3bc-ef489e5f651e/throttle-test-poster.jpg" alt="Two-prop motor bench test"/><span><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> Test footage</span></div><strong>Two-prop motor throttle test</strong><span class="tm-status "><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Recorded</span></button><div data-nodeid="throttle" data-handlepos="right" data-id="1-throttle-null-source" class="react-flow__handle react-flow__handle-right nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div></div><div class="react-flow__node react-flow__node-milestone selectable" style="z-index:0;transform:translate(740px,40px);pointer-events:all;visibility:hidden" data-id="training" data-testid="rf__node-training" tabindex="0" role="group" aria-roledescription="node" aria-describedby="react-flow__node-desc-1"><div class="tm-node is-active"><div data-nodeid="training" data-handlepos="left" data-id="1-training-null-target" class="react-flow__handle react-flow__handle-left nodrag nopan target connectable connectablestart connectableend connectionindicator"></div><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2 tm-node-button nodrag" aria-label="View RL model training" aria-pressed="true"><span class="tm-kicker">02 / Current work</span><strong>RL model training</strong><span class="tm-status tm-status-current"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-radio" aria-hidden="true"><path d="M16.247 7.761a6 6 0 0 1 0 8.478"></path><path d="M19.075 4.933a10 10 0 0 1 0 14.134"></path><path d="M4.925 19.067a10 10 0 0 1 0-14.134"></path><path d="M7.753 16.239a6 6 0 0 1 0-8.478"></path><circle cx="12" cy="12" r="2"></circle></svg>In progress</span></button><div data-nodeid="training" data-handlepos="right" data-id="1-training-null-source" class="react-flow__handle react-flow__handle-right nodrag nopan source connectable connectablestart connectableend connectionindicator"></div></div></div></div><div class="react-flow__viewport-portal"></div></div></div></div><div id="react-flow__node-desc-1" style="display:none">Press enter or space to select a node. You can then use the arrow keys to move the node around. Press delete to remove it and escape to cancel.</div><div id="react-flow__edge-desc-1" style="display:none">Press enter or space to select an edge. You can then press delete to remove it or escape to cancel.</div><div id="react-flow__aria-live-1" aria-live="assertive" aria-atomic="true" style="position:absolute;width:1px;height:1px;margin:-1px;border:0;padding:0;overflow:hidden;clip:rect(0px, 0px, 0px, 0px);clip-path:inset(100%)"></div></div><div class="tm-map-tools" aria-label="Map controls"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9" title="Zoom out" aria-label="Zoom out"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus" aria-hidden="true"><path d="M5 12h14"></path></svg></button><output aria-label="Zoom level">100<!-- -->%</output><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9" title="Zoom in" aria-label="Zoom in"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button><span class="tm-tool-divider"></span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9" title="Show entire timeline" aria-label="Show entire timeline"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg></button></div><div class="tm-map-legend"><span class="tm-live-dot"></span> Current work <span class="tm-recorded-dot"></span> Recorded test</div></section><aside class="tm-detail" aria-label="Selected milestone" aria-live="polite"><p class="tm-kicker">02 / Current work</p><span class="tm-detail-status">In progress</span><h2>RL model training</h2><p class="tm-detail-body">Training a reinforcement-learning model to intercept moving targets at 30 mph. This is the current training objective, not a demonstrated result.</p><dl class="tm-metrics"><div><dt>Training objective</dt><dd>30<small>mph</small></dd></div><div><dt>Method</dt><dd class="tm-metric-word">Reinforcement<br/>learning</dd></div></dl><div class="tm-step-nav"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-9 w-9" aria-label="Previous milestone" title="Previous milestone"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg></button><span>03<!-- --> / 03</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-9 w-9" aria-label="Next milestone" title="Next milestone" disabled=""><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button></div></aside></div><footer class="tm-footer"><span>UC Drone Club / Research &amp; development</span><span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-branch" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3"></path><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle></svg> More projects to come</span></footer></main></div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["../assets/index-D9X9pbw_.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"../assets/index-D9X9pbw_.js"}}]},"/timeline":$R[8]={preloads:$R[9]=["../assets/timeline-BbP3diqN.js","../assets/button-CNrjv0LY.js","../assets/arrow-left-DBjIBgfE.js","../assets/check-BHElQ-nj.js","../assets/project-timeline-VWyefExM.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1798416328920,s:"success",ssr:!0},$R[12]={i:" timeline timeline",u:1798416328920,s:"success",ssr:!0}]})($R["tsr"]);$_TSR.e();{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="../assets/index-D9X9pbw_.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script>
+</head>
+<body>
+<header id="siteHeader">
+  <nav class="left" aria-label="Primary">
+    <a href="../events/">Events</a>
+    <a href="../hackathon/">Hackathon</a>
+    <a href="../sponsors/">Sponsors</a>
+    <a href="../timeline/" aria-current="page">Timeline</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+  <a class="logo" href="../" aria-label="University of Cincinnati Drone Club">
+    University<br />of Cincinnati<br />Drone Club
+  </a>
+  <div class="header-right">
+    <a class="ticket" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <a href="../events/">Events</a>
+  <a href="../hackathon/">Hackathon</a>
+  <a href="../sponsors/">Sponsors</a>
+  <a href="../timeline/" aria-current="page">Timeline</a>
+  <a href="../hackathon/#signup">Hackathon signup</a>
+</nav>
+
+<main class="page-main" id="top">
+  <div class="page-hero">
+    <p class="eyebrow">UCDC / Project log</p>
+    <h1>Project timeline</h1>
+    <p class="lede">Hardware and autonomy research at UC Drone Club. Current work focuses on autonomous interception.</p>
+  </div>
+  <section>
+    <p class="eyebrow" style="color:var(--accent)">01 / Autonomous interception</p>
+    <h2 style="font-family:var(--serif);font-size:clamp(36px,5vw,64px);text-transform:uppercase;font-weight:400;line-height:1.02">Autonomous interception drone</h2>
+    <div class="timeline-list">
+      <article class="timeline-item">
+        <div class="idx">01 / Early testing</div>
+        <div>
+          <h2>Two-prop motor throttle test</h2>
+          <p class="status">Recorded</p>
+          <p>Early bench-test footage with two propellers at 80% maximum throttle.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="idx">02 / Current work</div>
+        <div>
+          <h2>RL model training</h2>
+          <p class="status">In progress</p>
+          <p>Training a reinforcement-learning model to intercept moving targets at 30 mph. This is the current training objective, not a demonstrated result.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="idx">03 / Next</div>
+        <div>
+          <h2>More projects to come</h2>
+          <p>UC Drone Club / Research &amp; development</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="footer-art" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <p class="footer-logo">University<br />of Cincinnati<br />Drone Club</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-label">Club updates by email</p>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" id="subscribeEmail" name="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required />
+          <button class="ticket on-accent" type="submit">Subscribe</button>
+        </form>
+        <p class="subscribe-note" id="subscribeNote" role="status"></p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <a href="../events/">Events</a>
+        <a href="../hackathon/">Hackathon</a>
+        <a href="../sponsors/">Sponsors</a>
+        <a href="../timeline/">Timeline</a>
+        <a href="../hackathon/#signup">Hackathon signup</a>
+        <a href="https://getinvolved.uc.edu/organization/ucdc" target="_blank" rel="noopener">Campus Link</a>
+      </nav>
+      <div class="footer-col" aria-label="Social links">
+        <a href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ucdroneclub" target="_blank" rel="noopener">Instagram @ucdroneclub</a>
+        <a href="https://x.com/UCDroneClub" target="_blank" rel="noopener">X @UCDroneClub</a>
+        <a href="https://www.youtube.com/@UCDroneClub" target="_blank" rel="noopener">YouTube @UCDroneClub</a>
+        <a href="mailto:ucdroneclub@gmail.com">ucdroneclub@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 University of Cincinnati Drone Club</span>
+      <span>Hackathon Feb 26–28 · Mixer March · Comp April</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
 
 </body></html>
