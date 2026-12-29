@@ -33,7 +33,7 @@
   /* ---------- ticker, duplicated for a seamless loop ---------- */
   var base = window.__UC_SITE_BASE__ || "/";
   var items = [
-    ["Hackathon Feb 26–28, 2027", base + "hackathon/#signup"],
+    ["Hackathon March 5–7, 2027", base + "hackathon/#signup"],
     ["Signup open now", base + "hackathon/#signup"],
     ["Tech Mixer March 2027", "https://discord.gg/J2ZNQ5EWn"],
     ["Drone Comp April 2027", "https://discord.gg/J2ZNQ5EWn"],

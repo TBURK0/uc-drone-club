@@ -8,7 +8,7 @@ Live site: [https://tburk0.github.io/uc-drone-club/](https://tburk0.github.io/uc
 
 - `/` — Home (Bodoni / Archivo design, Oxblood `#7A0C14`)
 - `/events` — Spring 2027 events
-- `/hackathon` — Drone Sim Hackathon attendance signup (Feb 26–28, 2027)
+- `/hackathon` — Drone Sim Hackathon attendance signup (March 5–7, 2027)
 - `/sponsors` — Sponsorship tiers
 - `/timeline` — Project timeline
 - `404.html` — Not found

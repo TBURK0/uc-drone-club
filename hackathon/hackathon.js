@@ -84,7 +84,7 @@
   const lines = [
     "$ ucdc sim --event drone-sim-hackathon",
     "event: Drone Sim Hackathon",
-    "when: February 2027",
+    "when: March 5–7, 2027",
     "arena: virtual sim",
     "score: quantitative",
     "teams: 1-4",
