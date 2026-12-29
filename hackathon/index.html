@@ -1,449 +1,199 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<script>
+(function () {
+  var path = location.pathname || "/";
+  var underProject = path === "/uc-drone-club" || path.indexOf("/uc-drone-club/") === 0;
+  window.__UC_SITE_BASE__ = underProject ? "/uc-drone-club/" : "/";
+})();
+</script>
 <title>Drone Sim Hackathon — UC Drone Club</title>
-<meta name="description" content="UC Drone Club Drone Sim Hackathon, February 2027. Virtual sim, quantitative scoring, three tracks. Sign up for attendance.">
-<meta property="og:title" content="Drone Sim Hackathon — UC Drone Club">
-<meta property="og:description" content="Program a drone. Beat the score. Virtual sim, February 2027. Attendance signup.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://tburk0.github.io/uc-drone-club/hackathon/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./hackathon.css">
+<meta name="description" content="UC Drone Club Drone Sim Hackathon, February 26–28, 2027. Virtual sim, three tracks. Sign up for attendance." />
+<meta property="og:title" content="Drone Sim Hackathon — UC Drone Club" />
+<meta property="og:description" content="Program a drone. Beat the score. Virtual sim, February 26–28, 2027. Attendance signup." />
+<link rel="icon" href="../favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/site.css" />
 </head>
 <body>
-<a class="skip" href="#signup">Skip to signup</a>
-
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>SIM STATUS · VIRTUAL · FEBRUARY 2027 · 3-DAY EVENT · TEAMS 1–4 · AI TOOLS ALLOWED · MIT LICENSE REQUIRED · PRIZE POOL ANNOUNCING SOON · QUANTITATIVE SCORING · NO EXPERIENCE NECESSARY · </span>
-    <span>SIM STATUS · VIRTUAL · FEBRUARY 2027 · 3-DAY EVENT · TEAMS 1–4 · AI TOOLS ALLOWED · MIT LICENSE REQUIRED · PRIZE POOL ANNOUNCING SOON · QUANTITATIVE SCORING · NO EXPERIENCE NECESSARY · </span>
-  </div>
-</div>
-<p class="sr-only">Status: virtual sim, February 2027, three-day event, teams of one to four, AI tools allowed, MIT license required, prize pool announcing soon.</p>
-
-<header class="nav">
-  <a class="brand" href="../">
-    <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4">
-      <circle cx="11" cy="11" r="8"></circle>
-      <circle cx="29" cy="11" r="8"></circle>
-      <circle cx="11" cy="29" r="8"></circle>
-      <circle cx="29" cy="29" r="8"></circle>
-      <circle cx="20" cy="20" r="3.2" fill="currentColor" stroke="none"></circle>
-    </svg>
-    <span>UC DRONE CLUB<span class="tick">.</span></span>
-  </a>
-  <nav aria-label="Hackathon">
-    <a href="#tracks">Tracks</a>
-    <a href="#demo">Demo</a>
-    <a href="#rules">Rules</a>
-    <a href="#signup">Signup</a>
+<header id="siteHeader">
+  <nav class="left" aria-label="Primary">
+    <a href="../events/">Events</a>
+    <a href="../hackathon/" aria-current="page">Hackathon</a>
+    <a href="../sponsors/">Sponsors</a>
+    <a href="../timeline/">Timeline</a>
   </nav>
-  <div class="nav-cta">
-    <a class="btn ghost" href="../">Club home</a>
-    <a class="btn solid" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
-  </div>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
-  <div class="mobile-nav" id="mobile-nav" hidden>
-    <a href="#tracks">Tracks</a>
-    <a href="#demo">Demo</a>
-    <a href="#rules">Rules</a>
-    <a href="#signup">Signup</a>
-    <a href="../">Club home</a>
-    <a href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+  <a class="logo" href="../" aria-label="University of Cincinnati Drone Club">
+    University<br />of Cincinnati<br />Drone Club
+  </a>
+  <div class="header-right">
+    <a class="ticket" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
   </div>
 </header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <a href="../events/">Events</a>
+  <a href="../hackathon/">Hackathon</a>
+  <a href="../sponsors/">Sponsors</a>
+  <a href="../timeline/">Timeline</a>
+  <a href="#signup">Hackathon signup</a>
+</nav>
 
-<main>
-  <section class="section cream form-section" id="signup">
-    <div class="wrap form-wrap">
-      <div class="sec-head">
-        <span class="idx">01 /</span>
-        <h2>Sign up.</h2>
-        <p>Attendance for the Drone Sim Hackathon · February 2027. We read every row.</p>
+<main class="page-main" id="top">
+  <p class="eyebrow" style="color:var(--accent);margin-bottom:18px">Spring 2027 · Virtual sim · February 26–28</p>
+  <section class="form-section" id="signup" aria-label="Attendance signup">
+    <h2>Sign up.</h2>
+    <p class="form-lede">Attendance for the Drone Sim Hackathon · February 26–28, 2027. We read every row.</p>
+    <form id="signup-form" novalidate>
+      <div class="honey" aria-hidden="true">
+        <label>Company <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
       </div>
-
-      <form id="signup-form" novalidate>
-        <div class="hp" aria-hidden="true">
-          <label>Company <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-        </div>
-
-        <div class="grid-2">
-          <label>Full name
-            <input name="full_name" type="text" autocomplete="name" required maxlength="120">
-          </label>
-          <label>Email
-            <input name="email" type="email" autocomplete="email" required maxlength="160">
-          </label>
-        </div>
-
-        <fieldset>
-          <legend>UC student?</legend>
-          <label class="choice"><input type="radio" name="uc_student" value="yes" required> Yes</label>
-          <label class="choice"><input type="radio" name="uc_student" value="no"> No</label>
-        </fieldset>
-
-        <label id="school-wrap" hidden>School
-          <input name="school" type="text" maxlength="120" autocomplete="organization">
+      <div class="form-grid">
+        <label>Full name<input name="full_name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+        <label class="full">UC student?
+          <span class="choices">
+            <label class="choice"><input type="radio" name="uc_student" value="yes" required> Yes</label>
+            <label class="choice"><input type="radio" name="uc_student" value="no"> No</label>
+          </span>
         </label>
-
-        <div class="grid-2">
-          <label>Year
-            <select name="year" required>
-              <option value="">Select</option>
-              <option>Freshman</option>
-              <option>Sophomore</option>
-              <option>Junior</option>
-              <option>Senior</option>
-              <option>Grad</option>
-              <option>Other</option>
-            </select>
-          </label>
-          <label>Major
-            <input name="major" type="text" required maxlength="120">
-          </label>
-        </div>
-
-        <div class="grid-2">
-          <label>Track preference
-            <select name="track" required>
-              <option value="">Select</option>
-              <option value="A">Track A · Software Sim-to-Real</option>
-              <option value="B">Track B · Hardware Automation and Refinement</option>
-              <option value="C">Track C · Electrical</option>
-              <option value="undecided">Undecided</option>
-            </select>
-          </label>
-          <label>Experience level
-            <select name="experience" required>
-              <option value="">Select</option>
-              <option>New to drones</option>
-              <option>Some sim or hobby builds</option>
-              <option>Built or programmed a drone</option>
-              <option>Competition experience</option>
-            </select>
-          </label>
-        </div>
-
-        <fieldset>
-          <legend>Team status</legend>
-          <label class="choice"><input type="radio" name="team_status" value="have_team" required> Have a team</label>
-          <label class="choice"><input type="radio" name="team_status" value="looking"> Looking for a team</label>
-          <label class="choice"><input type="radio" name="team_status" value="solo"> Solo</label>
-        </fieldset>
-
-        <label id="team-wrap" hidden>Team name
-          <input name="team_name" type="text" maxlength="80">
+        <label class="full" id="school-wrap" hidden>School<input name="school" type="text" maxlength="120" autocomplete="organization"></label>
+        <label>Year
+          <select name="year" required>
+            <option value="">Select</option>
+            <option>Freshman</option><option>Sophomore</option><option>Junior</option><option>Senior</option><option>Grad</option><option>Other</option>
+          </select>
         </label>
-
-        <label>GitHub or portfolio URL <span class="opt">optional</span>
+        <label>Major<input name="major" type="text" required maxlength="120"></label>
+        <label>Track preference
+          <select name="track" required>
+            <option value="">Select</option>
+            <option value="A">Track A · Software Sim-to-Real</option>
+            <option value="B">Track B · Hardware Automation and Refinement</option>
+            <option value="C">Track C · Electrical</option>
+            <option value="undecided">Undecided</option>
+          </select>
+        </label>
+        <label>Experience level
+          <select name="experience" required>
+            <option value="">Select</option>
+            <option>New to drones</option>
+            <option>Some sim or hobby builds</option>
+            <option>Built or programmed a drone</option>
+            <option>Competition experience</option>
+          </select>
+        </label>
+        <label class="full">Team status
+          <span class="choices">
+            <label class="choice"><input type="radio" name="team_status" value="have_team" required> Have a team</label>
+            <label class="choice"><input type="radio" name="team_status" value="looking"> Looking for a team</label>
+            <label class="choice"><input type="radio" name="team_status" value="solo"> Solo</label>
+          </span>
+        </label>
+        <label class="full" id="team-wrap" hidden>Team name<input name="team_name" type="text" maxlength="80"></label>
+        <label class="full">GitHub or portfolio URL <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span>
           <input name="portfolio" type="url" inputmode="url" placeholder="https://" maxlength="240">
         </label>
-
-        <label>Notes <span class="opt">optional</span>
+        <label class="full">Notes <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span>
           <textarea name="notes" rows="4" maxlength="1200"></textarea>
         </label>
-
-        <label class="choice agree">
+        <label class="full choice agree" style="text-transform:none;letter-spacing:0;font-size:16px;font-weight:400">
           <input type="checkbox" name="rules_agree" value="yes" required>
           I agree to the hackathon rules, including that every submission must include an MIT LICENSE.
         </label>
-
-        <p class="form-error" id="form-error" hidden></p>
-        <button class="btn solid submit" type="submit">Submit attendance</button>
-        <p class="fine">Submissions go to the club inbox. Discord is still the fastest place for updates.</p>
-      </form>
-
-      <div class="form-state success" id="form-success" hidden>
-        <p class="eyebrow">Received</p>
-        <h3>You are on the list.</h3>
-        <p>If this is the first submission from this form, the club inbox still has to confirm the FormSubmit activation email. After that, new rows arrive normally.</p>
-        <a class="btn solid" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
       </div>
-    </div>
-  </section>
-  <section class="hero" id="top">
-    <div class="hero-copy">
-      <p class="eyebrow">Spring 2027 · University of Cincinnati · Virtual sim</p>
-      <h1>Want actual experience, not just <em>larp</em> a hackathon?</h1>
-      <svg class="scribble" viewBox="0 0 420 18" aria-hidden="true">
-        <path d="M4 11 C 70 3, 140 16, 210 8 S 340 14, 416 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"></path>
-      </svg>
-      <p class="sub">Program a drone. Beat the score. A virtual sim with quantitative scoring, so winning is not biased. Builders who own a project. No experience necessary. Passion only.</p>
-      <div class="cta-row">
-        <a class="btn solid" href="#signup">Sign up for attendance</a>
-        <a class="btn ghost" href="#tracks">See the tracks</a>
+      <p class="form-error" id="form-error" hidden></p>
+      <div class="page-actions">
+        <button class="ticket solid" type="submit">Submit attendance</button>
       </div>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <span class="sheet-tag">Fig. 01 — Quadcopter, top view · SIM</span>
-      <div class="halftone"></div>
-      <svg class="schematic" viewBox="0 0 600 520" fill="none" stroke="currentColor" stroke-width="1.6">
-        <line x1="120" y1="58" x2="480" y2="58" stroke-dasharray="5 5"></line>
-        <line x1="120" y1="44" x2="120" y2="72"></line>
-        <line x1="480" y1="44" x2="480" y2="72"></line>
-        <text x="300" y="46" class="t-signal" stroke="none" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="3" text-anchor="middle">WHEELBASE</text>
-        <line x1="120" y1="120" x2="480" y2="400"></line>
-        <line x1="480" y1="120" x2="120" y2="400"></line>
-        <rect x="252" y="222" width="96" height="76"></rect>
-        <rect x="276" y="240" width="48" height="40" stroke-dasharray="4 4"></rect>
-        <g class="rotor"><circle cx="120" cy="120" r="62" stroke-dasharray="6 5"></circle><circle cx="120" cy="120" r="13"></circle><line x1="120" y1="120" x2="182" y2="92"></line><line x1="120" y1="120" x2="58" y2="148"></line></g>
-        <g class="rotor"><circle cx="480" cy="120" r="62" stroke-dasharray="6 5"></circle><circle cx="480" cy="120" r="13"></circle><line x1="480" y1="120" x2="542" y2="92"></line><line x1="480" y1="120" x2="418" y2="148"></line></g>
-        <g class="rotor"><circle cx="120" cy="400" r="62" stroke-dasharray="6 5"></circle><circle cx="120" cy="400" r="13"></circle><line x1="120" y1="400" x2="182" y2="372"></line><line x1="120" y1="400" x2="58" y2="428"></line></g>
-        <g class="rotor"><circle cx="480" cy="400" r="62" stroke-dasharray="6 5"></circle><circle cx="480" cy="400" r="13"></circle><line x1="480" y1="400" x2="542" y2="372"></line><line x1="480" y1="400" x2="418" y2="428"></line></g>
-        <line x1="348" y1="260" x2="452" y2="260"></line>
-        <circle cx="348" cy="260" r="3" fill="currentColor"></circle>
-        <text x="458" y="265" class="t-ink" stroke="none" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2">FC + ESC</text>
-        <line x1="252" y1="298" x2="160" y2="330"></line>
-        <circle cx="252" cy="298" r="3" fill="currentColor"></circle>
-        <text x="52" y="352" class="t-ink" stroke="none" font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="2">BATTERY</text>
-        <text x="86" y="212" class="t-signal" stroke="none" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2">ROTOR 01</text>
-        <text x="446" y="212" class="t-signal" stroke="none" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2">ROTOR 02</text>
-        <text x="86" y="492" class="t-signal" stroke="none" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2">ROTOR 03</text>
-        <text x="446" y="492" class="t-signal" stroke="none" font-family="IBM Plex Mono,monospace" font-size="12" letter-spacing="2">ROTOR 04</text>
-        <line x1="300" y1="96" x2="300" y2="424" stroke-dasharray="10 6 2 6" opacity=".55"></line>
-        <line x1="64" y1="260" x2="536" y2="260" stroke-dasharray="10 6 2 6" opacity=".55"></line>
-      </svg>
+      <p class="form-lede" style="margin-top:16px;font-size:16px">Submissions go to the club inbox. Discord is still the fastest place for updates.</p>
+    </form>
+    <div class="form-state success" id="form-success" hidden>
+      <p class="eyebrow" style="color:var(--accent)">Received</p>
+      <h3 style="font-family:var(--serif);font-size:42px;text-transform:uppercase;font-weight:400">You are on the list.</h3>
+      <p>If this is the first submission from this form, the club inbox still has to confirm the FormSubmit activation email. After that, new rows arrive normally.</p>
+      <div class="page-actions"><a class="ticket solid" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a></div>
     </div>
   </section>
 
-  <section class="stat-strip" aria-label="Event facts">
-    <div class="stat"><span>When</span><b>February 2027</b><small>Exact days TBA · 3-day event</small></div>
-    <div class="stat"><span>Where</span><b>Virtual sim</b><small>Scored in software, not vibes</small></div>
-    <div class="stat"><span>Teams</span><b>1–4</b><small>Solo is allowed</small></div>
-    <div class="stat"><span>Prize pool</span><b>Announcing soon</b><small>No amounts until they are real</small></div>
-  </section>
+  
+  <div class="page-hero">
+    <h1>Drone Sim Hackathon</h1>
+    <p class="lede">Program a drone. Beat the score. Three tracks, quantitative scoring, prize pool announcing soon. Teams of 1–4. AI tools allowed. MIT LICENSE required on every submission.</p>
+    <div class="page-actions">
+      <a class="ticket solid" href="#signup">Back to signup</a>
+      <a class="ticket" href="#tracks">See the tracks</a>
+    </div>
+  </div>
+  
+  </div>
 
-  <section class="section cream" id="how">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="idx">02 /</span>
-        <h2>You know how this goes.</h2>
-        <p>Most hackathon weekends end the same way. This one is scored.</p>
-      </div>
-      <div class="how-grid">
-        <article class="how-card dark">
-          <div class="term-mini" aria-hidden="true">
-            <p><span>$</span> git log --oneline | wc -l</p>
-            <p class="ok">214 commits</p>
-            <p><span>$</span> cat README.md | head -1</p>
-            <p class="ok">Built in 36 hours at a hackathon</p>
-            <p><span>$</span> ls demo/</p>
-            <p class="ok">slides.pdf</p>
-          </div>
-          <h3><s>Start months early.</s></h3>
-          <p>Half the room walks in with a project they built months ago. The score still has to survive the sim.</p>
-        </article>
-        <article class="how-card">
-          <div class="photo-fake" aria-hidden="true">
-            <div class="halftone"></div>
-            <p>SIM CAPTURE · NOT A SUBMISSION</p>
-          </div>
-          <h3><s>Post it on LinkedIn.</s></h3>
-          <p>The photo gets likes. Nobody flies a screenshot. Bring a run the judges can replay.</p>
-        </article>
-        <article class="how-card accent">
-          <div class="prize-fake" aria-hidden="true">
-            <span>PRIZE</span>
-            <b>Announcing soon</b>
-          </div>
-          <h3><s>Win a gadget.</s></h3>
-          <p>You do not start a company in a weekend. You do leave with a scored run, a repo, and an MIT LICENSE.</p>
-        </article>
-      </div>
+  <section id="tracks" style="margin-top:40px">
+    <div class="section-head"><h2>Three tracks</h2></div>
+    <p class="lede">Pick one track, or mark undecided on the form. Prize pool: announcing soon.</p>
+    <div class="track-cards">
+      <article class="track-card"><p class="tnum">Track A</p><h3>Software Sim-to-Real</h3><p>Autonomy, control, and sim work that has to hold up when the aircraft leaves the screen.</p></article>
+      <article class="track-card"><p class="tnum">Track B</p><h3>Hardware Automation &amp; Refinement</h3><p>Frames, mechanisms, and the automation that makes a build repeatable.</p></article>
+      <article class="track-card"><p class="tnum">Track C</p><h3>Electrical</h3><p>Power, wiring, sensing, and boards that keep the system honest in the air.</p></article>
     </div>
   </section>
 
-  <section class="section dark" id="tracks">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="idx">03 /</span>
-        <h2>Pick a track.</h2>
-        <p>Drone Sim Hackathon, February 2027.</p>
-      </div>
-      <div class="tracks">
-        <article class="track">
-          <div class="tnum">TRACK A</div>
-          <h3>Software Sim-to-Real</h3>
-          <p>Train models and program a drone to fly in sim, then prove it transfers to the real machine.</p>
-        </article>
-        <article class="track">
-          <div class="tnum">TRACK B</div>
-          <h3>Hardware Automation and Refinement</h3>
-          <p>Automate the build. Refine the machine until it holds up in the air, hit after hit.</p>
-        </article>
-        <article class="track">
-          <div class="tnum">TRACK C</div>
-          <h3>Electrical</h3>
-          <p>Power, wiring, and the systems that keep every rotor honest when it counts.</p>
-        </article>
-      </div>
+  <section style="margin-top:64px">
+    <div class="section-head"><h2>What to know</h2></div>
+    <div class="timeline-list">
+      <article class="timeline-item"><div class="idx">When</div><div><h2>February 26–28, 2027</h2><p>Three-day virtual sim event. Exact daily schedule TBA.</p></div></article>
+      <article class="timeline-item"><div class="idx">Teams</div><div><h2>1–4 people</h2><p>Solo is fine. Looking for a team is fine. Bring a finished idea or start from zero.</p></div></article>
+      <article class="timeline-item"><div class="idx">Prizes</div><div><h2>Announcing soon</h2><p>No amounts until they are real.</p></div></article>
+      <article class="timeline-item"><div class="idx">Rules</div><div><h2>MIT LICENSE required</h2><p>AI tools are allowed. Every submission needs an MIT LICENSE. Scoring is quantitative.</p></div></article>
     </div>
-  </section>
-
-  <section class="section red" id="start">
-    <div class="wrap">
-      <div class="sec-head light">
-        <span class="idx">04 /</span>
-        <h2>Start here.</h2>
-        <p>Your guide from signup to the scored run.</p>
-      </div>
-      <div class="carousel" data-carousel>
-        <div class="carousel-track" tabindex="0" aria-label="Start here steps">
-          <article class="slide">
-            <span>01</span>
-            <h3>Sign up</h3>
-            <p>Attendance first. Name, school, track, team status. Takes a minute.</p>
-            <a class="btn solid darkbtn" href="#signup">Open the form</a>
-          </article>
-          <article class="slide">
-            <span>02</span>
-            <h3>Pick a track</h3>
-            <p>Software, hardware, or electrical. Undecided is fine on the form.</p>
-          </article>
-          <article class="slide">
-            <span>03</span>
-            <h3>Make a team</h3>
-            <p>Teams of 1–4. Bring a team, look for one, or run solo.</p>
-          </article>
-          <article class="slide">
-            <span>04</span>
-            <h3>Build in sim</h3>
-            <p>Three days. AI tools allowed. The sim is the arena.</p>
-          </article>
-          <article class="slide">
-            <span>05</span>
-            <h3>Ship the repo</h3>
-            <p>Every submission must include an MIT LICENSE. No license, no score.</p>
-          </article>
-        </div>
-        <div class="carousel-nav">
-          <button type="button" class="btn ghost lightbtn" data-prev aria-label="Previous step">Prev</button>
-          <div class="dots" data-dots></div>
-          <button type="button" class="btn ghost lightbtn" data-next aria-label="Next step">Next</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section dark" id="demo">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="idx">05 /</span>
-        <h2>Poke the loop.</h2>
-        <p>Interactive sim demo. Not a live aircraft. Not a campus flight.</p>
-      </div>
-      <div class="demo-grid">
-        <div class="panel">
-          <div class="panel-top">
-            <span>SIM · PATH HOLD</span>
-            <span id="demo-status">ARMED · SIM</span>
-          </div>
-          <canvas id="sim-canvas" width="720" height="420" aria-label="Simulated drone path demo. Click or drag to move the target."></canvas>
-          <p class="hint">Click or drag the target. Tune the gains. Watch the error fall. This is a browser sim.</p>
-          <div class="gains">
-            <label>Kp <input id="kp" type="range" min="0.2" max="4" step="0.1" value="1.6"><b id="kp-v">1.6</b></label>
-            <label>Ki <input id="ki" type="range" min="0" max="1.2" step="0.05" value="0.15"><b id="ki-v">0.15</b></label>
-            <label>Kd <input id="kd" type="range" min="0" max="2" step="0.05" value="0.55"><b id="kd-v">0.55</b></label>
-          </div>
-        </div>
-        <div class="panel terminal-panel">
-          <div class="panel-top"><span>TTY · UCDC SIM</span><span>LOCAL</span></div>
-          <pre id="term" class="term" aria-live="polite"></pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section cream" id="telemetry">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="idx">06 /</span>
-        <h2>Live-looking, still a sim.</h2>
-        <p>Sample traces and a mock board. Not event results.</p>
-      </div>
-      <div class="viz-grid">
-        <article class="viz-card">
-          <div class="viz-label">SIM PREVIEW · TELEMETRY</div>
-          <canvas id="telem-canvas" width="640" height="240" aria-label="Animated sample telemetry traces labeled sim preview"></canvas>
-          <dl class="telem-readout">
-            <div><dt>ALT</dt><dd id="t-alt">12.4 m</dd></div>
-            <div><dt>ERR</dt><dd id="t-err">0.18 m</dd></div>
-            <div><dt>LOOP</dt><dd id="t-hz">250 Hz</dd></div>
-          </dl>
-        </article>
-        <article class="viz-card">
-          <div class="viz-label">SAMPLE · SIM LEADERBOARD PREVIEW</div>
-          <table class="board">
-            <thead><tr><th>#</th><th>Callsign</th><th>Track</th><th>Score</th></tr></thead>
-            <tbody id="board-body">
-              <tr><td>1</td><td>SIM-ALPHA</td><td>A</td><td>984</td></tr>
-              <tr><td>2</td><td>SIM-BRAVO</td><td>B</td><td>961</td></tr>
-              <tr><td>3</td><td>SIM-CHARLIE</td><td>C</td><td>940</td></tr>
-              <tr><td>4</td><td>SIM-DELTA</td><td>A</td><td>918</td></tr>
-              <tr><td>5</td><td>SIM-ECHO</td><td>B</td><td>902</td></tr>
-            </tbody>
-          </table>
-          <p class="fine">Placeholder callsigns. Scores reshuffle for the preview only.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section dark" id="rules">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="idx">07 /</span>
-        <h2>The rules that matter.</h2>
-        <p>Short list. The rest is TBA in Discord.</p>
-      </div>
-      <ul class="rules">
-        <li><b>Virtual sim.</b> The hackathon runs in simulation. This page is not a flight waiver and not an invitation to fly on campus.</li>
-        <li><b>Quantitative scoring.</b> Winning is not biased. The score is the score.</li>
-        <li><b>Teams of 1–4.</b> Solo entries are valid.</li>
-        <li><b>AI tools allowed.</b> Use them. Own the result.</li>
-        <li><b>3-day event</b> in February 2027. Exact start and end times TBA.</li>
-        <li><b>MIT LICENSE required.</b> Every submission must include an MIT LICENSE.</li>
-        <li><b>Prize pool:</b> Announcing soon.</li>
-      </ul>
+    <div class="page-actions" style="margin-top:28px">
+      <a class="ticket solid" href="#signup">Sign up</a>
+      <a class="ticket" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
     </div>
   </section>
 
 </main>
-
-<footer class="foot">
-  <div class="wrap">
-    <h2>Own a project this semester.</h2>
-    <div class="cta-row">
-      <a class="btn solid" href="#signup">Sign up</a>
-      <a class="btn ghost" href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Join Discord</a>
-      <a class="btn ghost" href="../">Club home</a>
+<footer>
+  <div class="footer-art" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <p class="footer-logo">University<br />of Cincinnati<br />Drone Club</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-label">Club updates by email</p>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" id="subscribeEmail" name="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required />
+          <button class="ticket on-accent" type="submit">Subscribe</button>
+        </form>
+        <p class="subscribe-note" id="subscribeNote" role="status"></p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <a href="../events/">Events</a>
+        <a href="../hackathon/">Hackathon</a>
+        <a href="../sponsors/">Sponsors</a>
+        <a href="../timeline/">Timeline</a>
+        <a href="../hackathon/#signup">Hackathon signup</a>
+        <a href="https://getinvolved.uc.edu/organization/ucdc" target="_blank" rel="noopener">Campus Link</a>
+      </nav>
+      <div class="footer-col" aria-label="Social links">
+        <a href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ucdroneclub" target="_blank" rel="noopener">Instagram @ucdroneclub</a>
+        <a href="https://x.com/UCDroneClub" target="_blank" rel="noopener">X @UCDroneClub</a>
+        <a href="https://www.youtube.com/@UCDroneClub" target="_blank" rel="noopener">YouTube @UCDroneClub</a>
+        <a href="mailto:ucdroneclub@gmail.com">ucdroneclub@gmail.com</a>
+      </div>
     </div>
-    <div class="title-block">
-      <div>Project<b>Drone Sim Hackathon</b></div>
-      <div>Season<b>February 2027</b></div>
-      <div>Sheet<b>SIM / RED</b></div>
-      <div>Scale<b>NTS</b></div>
-    </div>
-    <div class="foot-line">
-      <span>UC Drone Club</span>
-      <a href="../">Club site</a>
-      <a href="https://www.instagram.com/ucdroneclub" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://x.com/UCDroneClub" target="_blank" rel="noopener">X</a>
-      <a href="https://www.youtube.com/@UCDroneClub" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://discord.gg/J2ZNQ5EWn" target="_blank" rel="noopener">Discord</a>
-      <a href="https://getinvolved.uc.edu/organization/ucdc" target="_blank" rel="noopener">Campus Link</a>
-      <a href="mailto:ucdroneclub@gmail.com">ucdroneclub@gmail.com</a>
+    <div class="footer-bottom">
+      <span>© 2027 University of Cincinnati Drone Club</span>
+      <span>Hackathon Feb 26–28 · Mixer March · Comp April</span>
     </div>
   </div>
 </footer>
-
-<script src="./hackathon.js" defer></script>
-</body>
-</html>
+<script src="../assets/site.js"></script>
+<script src="hackathon-form.js"></script>
+</body></html>
